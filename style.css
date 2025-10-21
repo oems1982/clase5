@@ -1,0 +1,98 @@
+/*Flexbox*/
+
+header {
+    background-color:aliceblue;
+    color:black;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .menu {
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    img{
+    height: 25px;
+    }
+    cursor: pointer;
+}
+.mmenu{
+    display: flex;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    color: black;
+    justify-content: space-around;
+    align-items: center;
+    background-color:white;
+    img{
+    height: 25px;
+    }
+    /* height: 10px; */
+    /* padding: 15px; */
+}
+
+.img-header{
+    display: grid;
+    grid-template-columns: auto;
+    
+    /* gap: 15px; */
+}
+
+.flex-img{
+    display: flex;
+    /* flex-wrap: nowrap; */
+    /* flex-wrap: wrap-reverse; */
+    flex-wrap: wrap; 
+    /* flex-wrap: wrap; */
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    /* padding: 15px; */
+    /* margin: 10px; */
+}
+
+.articulo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    /* width: 300px; */
+    margin-top: 25px;
+    /* height: auto; */
+    /* border: 1px solid brown; */
+    /* border-radius: 10px; */
+    /* margin: 5px; */
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    /* margin: 5px; */
+    h3 margin: 0px;
+}
+
+.articulo img{
+    width: 100%;
+    /* border-radius: 10px; */
+}
+/* .articulo h3{ */
+    /* margin: 1px; */
+/* } */
+
+/* grid */
+
+.galeria-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,200px);
+    gap: 15px;
+}
+
+.gallery-item{
+    background-color: blanchedalmond;
+    display: grid;
+    place-items: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 3rem;
+}
